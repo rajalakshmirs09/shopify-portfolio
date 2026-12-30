@@ -316,10 +316,14 @@ button {
     color: #a1a1aa;
     font-size: 11px;
     text-transform: uppercase;
-    letter-spacing: .11em
+    letter-spacing: .11em;
+    border-radius: 18px;
+    line-height: 1.6;
+    max-width: 560px
 }
 
 .availability i {
+    flex: none;
     width: 7px;
     height: 7px;
     background: #22c55e;
@@ -2327,11 +2331,6 @@ bottom: -3%;
 .real-project.tone-red .project-preview {
     background: radial-gradient(circle at 65% 20%, rgba(239, 68, 68, .15), transparent 50%), #130e0f
 }
-
-.real-project.tone-auram .project-preview {
-    background: radial-gradient(circle at 65% 20%, rgba(216, 180, 254, .16), transparent 50%), #120f14
-}
-
 .real-project .project-number {
     top: 25px;
     left: 30px;
@@ -2840,21 +2839,6 @@ select:focus-visible {
 .real-project:hover .project-image-shell.is-loaded>img {
     filter: brightness(1.035)
 }
-
-.project-image-shell.is-auram>img {
-    object-fit: cover;
-    object-position: top center;
-    transform: scale(1.018)
-}
-
-.project-image-shell.is-auram.is-loaded>img {
-    transform: scale(1)
-}
-
-.real-project:hover .project-image-shell.is-auram.is-loaded>img {
-    transform: scale(1.025)
-}
-
 .project-image-skeleton {
     position: absolute;
     z-index: 1;
